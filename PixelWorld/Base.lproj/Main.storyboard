@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_9" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Wellcome View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="WellcomeViewController" customModule="PixelWorld" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="welcome_bg" translatesAutoresizingMaskIntoConstraints="NO" id="1yT-SV-dSS">
+                                <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="logo" translatesAutoresizingMaskIntoConstraints="NO" id="4AJ-Vf-FP0">
+                                <rect key="frame" x="101" y="118" width="238" height="127"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="127" id="0Nk-d6-1O4"/>
+                                    <constraint firstAttribute="width" constant="238" id="Cae-lC-FKu"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="PixelWorld" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5xL-PQ-OQI">
+                                <rect key="frame" x="90" y="298" width="260" height="47"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="47" id="OS8-bP-qkM"/>
+                                    <constraint firstAttribute="width" constant="260" id="aJZ-8T-pyI"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="ArialMT" family="Arial" pointSize="47"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="rwo-df-6Yv" customClass="CustomButton" customModule="PixelWorld" customModuleProvider="target">
+                                <rect key="frame" x="120" y="821" width="200" height="109"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="109" id="He2-0S-Cq1"/>
+                                    <constraint firstAttribute="width" constant="200" id="yDM-US-2UB"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Choose Fation">
+                                    <backgroundConfiguration key="background" cornerRadius="10">
+                                        <color key="backgroundColor" white="0.4606451955782313" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </backgroundConfiguration>
+                                    <fontDescription key="titleFontDescription" name="ArialMT" family="Arial" pointSize="20"/>
+                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <segue destination="gq8-0v-n3g" kind="show" id="DDv-Vg-i1x"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="rwo-df-6Yv" secondAttribute="bottom" constant="26" id="0Zs-ff-enx"/>
+                            <constraint firstAttribute="bottom" secondItem="1yT-SV-dSS" secondAttribute="bottom" id="9kP-cR-e2B"/>
+                            <constraint firstItem="rwo-df-6Yv" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="A99-Gz-6vG"/>
+                            <constraint firstItem="5xL-PQ-OQI" firstAttribute="bottom" secondItem="4AJ-Vf-FP0" secondAttribute="bottom" constant="100" id="Apx-ay-Idt"/>
+                            <constraint firstItem="5xL-PQ-OQI" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="236" id="Gke-ie-6GW"/>
+                            <constraint firstItem="1yT-SV-dSS" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="OpU-2V-eGe"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="1yT-SV-dSS" secondAttribute="trailing" id="RBo-0J-Mxi"/>
+                            <constraint firstItem="5xL-PQ-OQI" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="Yer-nG-95Q"/>
+                            <constraint firstItem="4AJ-Vf-FP0" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="b1K-ny-VtG"/>
+                            <constraint firstItem="1yT-SV-dSS" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="do4-8b-59Y"/>
+                            <constraint firstItem="1yT-SV-dSS" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="k7q-8D-eA4"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-27.5390625" y="2.1961932650073206"/>
+        </scene>
+        <!--Choose Faction View Controller-->
+        <scene sceneID="1QP-IJ-tGK">
+            <objects>
+                <viewController id="gq8-0v-n3g" customClass="ChooseFactionViewController" customModule="PixelWorld" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="yN1-qA-jaP">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="946"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="select_character_faction_bg" translatesAutoresizingMaskIntoConstraints="NO" id="MPD-uh-Kxm">
+                                <rect key="frame" x="0.0" y="0.0" width="440" height="946"/>
+                            </imageView>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="equalSpacing" alignment="center" spacing="43" translatesAutoresizingMaskIntoConstraints="NO" id="qXt-IH-pYB">
+                                <rect key="frame" x="20" y="128" width="400" height="137"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Magiction" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gV6-Lc-G6X">
+                                        <rect key="frame" x="90.333333333333329" y="0.0" width="219.33333333333337" height="47"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="47" id="muU-oQ-NG5"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" name="Arial-BoldMT" family="Arial" pointSize="47"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Armor" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ck9-ZW-qZn">
+                                        <rect key="frame" x="129.33333333333331" y="90" width="141.33333333333331" height="47"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="47" id="KIc-Bh-7pF"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" name="Arial-BoldMT" family="Arial" pointSize="47"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                            <button opaque="NO" contentMode="scaleToFill" enabled="NO" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="nBQ-cj-e57" customClass="CustomButton" customModule="PixelWorld" customModuleProvider="target">
+                                <rect key="frame" x="120" y="807" width="200" height="109"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="109" id="Lgz-f4-XMT"/>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="109" id="WJr-tj-OnR"/>
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="200" id="bbQ-FC-Um1"/>
+                                    <constraint firstAttribute="width" constant="200" id="f06-Xo-IrY"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Start Game">
+                                    <backgroundConfiguration key="background" cornerRadius="10">
+                                        <color key="backgroundColor" white="0.4606451956" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </backgroundConfiguration>
+                                    <fontDescription key="titleFontDescription" name="ArialMT" family="Arial" pointSize="20"/>
+                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="onStartGamePressed:" destination="gq8-0v-n3g" eventType="touchUpInside" id="fVG-qL-sFN"/>
+                                    <segue destination="biv-gK-oCB" kind="show" identifier="inGameSeque" id="IrT-Wz-Fqk"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="JEa-WM-m58">
+                                <rect key="frame" x="20" y="20" width="75" height="39"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Button"/>
+                                <connections>
+                                    <segue destination="oaq-9C-E8l" kind="unwind" unwindAction="fromChooseFactionWithSegue:" id="254-ws-UCd"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="8nK-iJ-OKt"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="MPD-uh-Kxm" firstAttribute="leading" secondItem="8nK-iJ-OKt" secondAttribute="leading" id="7hJ-2O-kpw"/>
+                            <constraint firstItem="8nK-iJ-OKt" firstAttribute="bottom" secondItem="nBQ-cj-e57" secondAttribute="bottom" constant="30" id="8XX-yv-EZ0"/>
+                            <constraint firstItem="qXt-IH-pYB" firstAttribute="leading" secondItem="8nK-iJ-OKt" secondAttribute="leading" constant="20" id="9RF-sT-b3v"/>
+                            <constraint firstItem="MPD-uh-Kxm" firstAttribute="top" secondItem="yN1-qA-jaP" secondAttribute="top" id="ULI-7S-uWy"/>
+                            <constraint firstItem="8nK-iJ-OKt" firstAttribute="trailing" secondItem="qXt-IH-pYB" secondAttribute="trailing" constant="20" id="YnM-xW-KXT"/>
+                            <constraint firstItem="MPD-uh-Kxm" firstAttribute="trailing" secondItem="8nK-iJ-OKt" secondAttribute="trailing" id="bb8-5q-F4O"/>
+                            <constraint firstAttribute="bottom" secondItem="MPD-uh-Kxm" secondAttribute="bottom" id="glR-d9-TIi"/>
+                            <constraint firstItem="nBQ-cj-e57" firstAttribute="centerX" secondItem="yN1-qA-jaP" secondAttribute="centerX" id="iEP-3q-phW"/>
+                            <constraint firstItem="qXt-IH-pYB" firstAttribute="top" secondItem="8nK-iJ-OKt" secondAttribute="top" constant="128" id="nBX-W0-doe"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="2z8-Hr-r5e"/>
+                    <connections>
+                        <outlet property="armorLabel" destination="Ck9-ZW-qZn" id="SgH-r7-swi"/>
+                        <outlet property="magicianLabel" destination="gV6-Lc-G6X" id="C4h-pZ-pEk"/>
+                        <outlet property="startGameBtn" destination="nBQ-cj-e57" id="Dcx-EJ-FHs"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="ddo-VB-aQj" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+                <exit id="oaq-9C-E8l" userLabel="Exit" sceneMemberID="exit"/>
+            </objects>
+            <point key="canvasLocation" x="718.63636363636374" y="1.882845188284519"/>
+        </scene>
+        <!--In Game View Controller-->
+        <scene sceneID="Y8Y-SN-y6Y">
+            <objects>
+                <viewController id="biv-gK-oCB" customClass="InGameViewController" customModule="PixelWorld" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="dvn-3h-b1H">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="946"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="welcome_bg" translatesAutoresizingMaskIntoConstraints="NO" id="T9e-mF-CIZ">
+                                <rect key="frame" x="0.0" y="0.0" width="440" height="946"/>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="fCm-2I-jep"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="T9e-mF-CIZ" secondAttribute="bottom" id="DFF-Q5-t8c"/>
+                            <constraint firstItem="T9e-mF-CIZ" firstAttribute="trailing" secondItem="fCm-2I-jep" secondAttribute="trailing" id="LUM-VK-x7W"/>
+                            <constraint firstItem="T9e-mF-CIZ" firstAttribute="leading" secondItem="fCm-2I-jep" secondAttribute="leading" id="abV-Wh-8Rg"/>
+                            <constraint firstItem="T9e-mF-CIZ" firstAttribute="top" secondItem="dvn-3h-b1H" secondAttribute="top" id="gcH-Rc-eJA"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="uWi-wp-S8m"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="U4D-ZO-FU6" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1495" y="2"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="logo" width="640" height="640"/>
+        <image name="select_character_faction_bg" width="133.66667175292969" height="238.33332824707031"/>
+        <image name="welcome_bg" width="164.33332824707031" height="241.33332824707031"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
